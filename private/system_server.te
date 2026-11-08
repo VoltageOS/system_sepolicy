@@ -1094,6 +1094,8 @@ allow system_server artd_service:service_manager find;
 allow system_server artd_pre_reboot_service:service_manager find;
 allow system_server audioserver_service:service_manager find;
 allow system_server authorization_service:service_manager find;
+binder_call(system_server, system_app)
+allow system_server tracker_shield_policy_service:service_manager find;
 allow system_server batteryproperties_service:service_manager find;
 allow system_server cameraserver_service:service_manager find;
 allow system_server compos_service:service_manager find;

@@ -454,6 +454,7 @@
 /system/bin/crash_dump64                                          crash_dump_exec
 /system/etc/aconfig                                               system_aconfig_storage_file
 /system/etc/cgroups.json                                          cgroup_desc_file
+/system/etc/tracker-resolver/hosts.txt                            tracker_shield_db_file
 /system/etc/task_profiles/cgroups_0.json                          cgroup_desc_file
 /system/etc/task_profiles/cgroups_999.json                        cgroup_desc_file
 /system/etc/event-log-tags                                        system_event_log_tags_file

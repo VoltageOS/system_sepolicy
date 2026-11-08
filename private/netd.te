@@ -120,6 +120,7 @@ allow netd dnsmasq:process { sigkill signal };
 binder_use(netd)
 add_service(netd, netd_service)
 add_service(netd, dnsresolver_service)
+add_service(netd, tracker_shield_policy_service)
 add_service(netd, mdns_service)
 allow netd dumpstate:fifo_file  { getattr write };
 
@@ -190,6 +191,8 @@ neverallow {
     -netd
     -netutils_wrapper
 } dnsresolver_service:service_manager find;
+allow netd tracker_shield_db_file:dir r_dir_perms;
+allow netd tracker_shield_db_file:file r_file_perms;
 
 # only system_server, dumpstate and network stack app may find mdns service
 neverallow {

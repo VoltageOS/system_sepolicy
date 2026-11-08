@@ -44,6 +44,9 @@ is_flag_enabled(RELEASE_SUPERVISION_SERVICE, `
     type supervision_service, app_api_service, ephemeral_app_api_service, system_server_service, service_manager_type;
 ')
 type task_continuity_service,       app_api_service, system_server_service, service_manager_type;
+type app_watch_service,             system_server_service, service_manager_type;
+type tracker_shield_service,        system_server_service, service_manager_type;
+type tracker_shield_policy_service, service_manager_type;
 type tracingproxy_service,          system_server_service, service_manager_type;
 type tradeinmode_service,           system_server_service, service_manager_type;
 type transparency_service,          system_server_service, service_manager_type;

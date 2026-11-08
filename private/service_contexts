@@ -529,6 +529,9 @@ time_zone_detector                        u:object_r:timezonedetector_service:s0
 theme                                     u:object_r:theme_service:s0
 thermalservice                            u:object_r:thermal_service:s0
 thread_network                            u:object_r:threadnetwork_service:s0
+app_watch                                 u:object_r:app_watch_service:s0
+tracker_shield                            u:object_r:tracker_shield_service:s0
+tracker_shield_policy                     u:object_r:tracker_shield_policy_service:s0
 tracing.proxy                             u:object_r:tracingproxy_service:s0
 tradeinmode                               u:object_r:tradeinmode_service:s0
 translation                               u:object_r:translation_service:s0

@@ -85,6 +85,8 @@ allow platform_app_all radio_service:service_manager find;
 allow platform_app_all thermal_service:service_manager find;
 allow platform_app_all app_api_service:service_manager find;
 allow platform_app_all system_api_service:service_manager find;
+# com.android.systemui reads the tracker shield state for its Quick Settings tile.
+allow platform_app_all tracker_shield_service:service_manager find;
 allow platform_app_all vr_manager_service:service_manager find;
 allow platform_app_all stats_service:service_manager find;
 allow platform_app_all tradeinmode_service:service_manager find;
